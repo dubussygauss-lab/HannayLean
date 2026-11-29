@@ -72,6 +72,10 @@ The Lean code was written with the AI assistant Claude (Anthropic) at the direct
 
 Apache License 2.0, see `LICENSE`.
 
+## Archive
+
+A snapshot of this repository, together with the numerical code and data of the paper, is archived at https://doi.org/10.5281/zenodo.24641073.
+
 ## Citation
 
 C.-F. Kam and E.-J. Kuo, *The Hannay angle of a nonlinear spin diverges at the excited-state quantum phase transition*, submitted to New Journal of Physics (2026).
