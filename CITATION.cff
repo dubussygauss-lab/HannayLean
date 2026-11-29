@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the accompanying paper."
+title: "HannayLean: Lean 4 formalization for 'The Hannay angle of a nonlinear spin diverges at the excited-state quantum phase transition'"
+authors:
+  - family-names: Kam
+    given-names: Chon-Fai
+  - family-names: Kuo
+    given-names: En-Jui
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "The Hannay angle of a nonlinear spin diverges at the excited-state quantum phase transition"
+  authors:
+    - family-names: Kam
+      given-names: Chon-Fai
+    - family-names: Kuo
+      given-names: En-Jui
+  journal: "New Journal of Physics"
+  status: submitted
+  year: 2026

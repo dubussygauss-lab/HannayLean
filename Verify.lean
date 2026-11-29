@@ -1,0 +1,30 @@
+import HannayLean
+open HannayLean
+#print axioms HannayLean.Sy_mean
+#print axioms HannayLean.Tq_poly_one_lowest
+#print axioms HannayLean.Tq_poly_one_ne_zero
+#print axioms HannayLean.chi_dot
+#print axioms HannayLean.dfiniteC_to_real
+#print axioms HannayLean.dfinite_of_inhomogeneous
+#print axioms HannayLean.dfinite_of_rational
+#print axioms HannayLean.dfinite_sub_const
+#print axioms HannayLean.euler_expand
+#print axioms HannayLean.euler_iteratedDeriv
+#print axioms HannayLean.exists_alpha_beta
+#print axioms HannayLean.exists_s1
+#print axioms HannayLean.hannay_from_identity
+#print axioms HannayLean.hasDerivAt_δ
+#print axioms HannayLean.integral_pow_mul_log_inv
+#print axioms HannayLean.key_nonvanishing
+#print axioms HannayLean.mu_identity_deriv
+#print axioms HannayLean.mu_identity_m
+#print axioms HannayLean.mu_identity_ratio
+#print axioms HannayLean.not_dfinite_S2
+#print axioms HannayLean.not_dfinite_S2_AB
+#print axioms HannayLean.pendulum_conditional
+#print axioms HannayLean.second_deriv_inverse
+#print axioms HannayLean.series_DW
+#print axioms HannayLean.series_inversion
+#print axioms HannayLean.theorem1_conditional
+#print axioms HannayLean.theorem1_consequences
+#print axioms HannayLean.δ_tendsto
