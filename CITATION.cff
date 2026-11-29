@@ -7,6 +7,7 @@ authors:
   - family-names: Kuo
     given-names: En-Jui
 license: Apache-2.0
+doi: 10.5281/zenodo.24641073
 preferred-citation:
   type: article
   title: "The Hannay angle of a nonlinear spin diverges at the excited-state quantum phase transition"
